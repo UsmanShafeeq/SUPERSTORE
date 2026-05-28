@@ -1,0 +1,58 @@
+# =========================
+# CORE DJANGO STACK (YOUR CURRENT)
+# =========================
+Django==5.2.14
+djangorestframework==3.16.1
+django-cors-headers==4.7.0
+djangorestframework-simplejwt==5.5.1
+pandas==2.3.1
+numpy==2.3.2
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+sqlparse==0.5.3
+asgiref==3.9.1
+six==1.17.0
+
+# =========================
+# 🔥 AI + RAG SYSTEM (NEW)
+# =========================
+requests==2.32.3
+httpx==0.27.0
+
+# LangChain (RAG + Agents)
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-core==0.2.35
+
+# Vector DB (choose one or both)
+faiss-cpu==1.8.0.post1
+chromadb==0.5.5
+
+# Embeddings / NLP
+sentence-transformers==3.0.1
+tiktoken==0.7.0
+
+# PDF + Document AI
+pypdf==4.3.1
+
+# =========================
+# 🌐 REAL-TIME CHAT (WEBSOCKET)
+# =========================
+channels==4.1.0
+daphne==4.1.2
+channels-redis==4.2.0
+
+# =========================
+# 🎤 VOICE AI (OPTIONAL)
+# =========================
+SpeechRecognition==3.10.4
+pyttsx3==2.90
+pyaudio==0.2.14
+
+# =========================
+# ⚡ PERFORMANCE / PRODUCTION
+# =========================
+redis==5.0.8
+uvicorn==0.30.6
+gunicorn==22.0.0
